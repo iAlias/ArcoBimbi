@@ -1,5 +1,7 @@
 # Arcobimbi 🌈
 
+[![Offrimi un caffè](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
+
 **Giornate piene di gioco per bambini dai 2 ai 5 anni.** Un'app per genitori e bambini che propone ogni
 giorno le attività da fare insieme, tutto l'anno, con un timer arcobaleno per le routine e 16 minigiochi
 con la voce che legge le consegne. Funziona anche senza rete, sul web e come app Android.
